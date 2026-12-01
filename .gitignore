@@ -1,0 +1,17 @@
+# Private source material and locally injected custom audio. Never commit these.
+/original/
+/custom-audio/
+/local-exports/
+/presentation/Beat-the-Newlyweds-Custom.pptx
+/obs/Beat-the-Newlyweds-Custom.json
+
+# Local OBS state and recordings
+*.log
+*.mkv
+*.mov
+*.mp4
+*.webm
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
