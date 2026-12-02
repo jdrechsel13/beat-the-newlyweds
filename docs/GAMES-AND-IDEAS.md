@@ -143,8 +143,8 @@
 - **Audience team:** **1 real couple** from the audience — ideally a couple who have **been married for many years** (freshly married vs. seasoned pros always gets huge laughs!)
 - **Recommended rounds:** 8–12 questions
 
-> [!NOTE]
-> **For All Couples:** As an example, the template uses two colored cards (*Blue = Him, Red = Her*). The game works just as seamlessly for same-sex couples — simply use **two neutral colors** (one assigned to each partner), **“Left / Right”**, or **name cards**.
+> **Disclaimer – Open to All Couples:**
+> This project is welcoming to **all couples** — we wholeheartedly support same-sex couples and never want to exclude or discriminate against anyone. To keep the starter PowerPoint template as simple as possible, the *Couple Trivia* example defaults to man and woman (Blue = Him, Red = Her). The game works just as seamlessly for same-sex couples: simply use two neutral colors (one per partner), “Left / Right”, or name cards instead.
 
 ### Flow & Host Notes
 - Both couples sit **back-to-back** so partners cannot peek at each other.
